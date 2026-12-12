@@ -1,0 +1,15 @@
+[project]
+name = "a-person-mask-generator-offline"
+description = "Offline-ready, memory-guarded repackaging of a-person-mask-generator with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.5"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/a-person-mask-generator-offline"
+Upstream = "https://github.com/djbielejeski/a-person-mask-generator"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "a-person-mask-generator (Offline)"
+Icon = ""
